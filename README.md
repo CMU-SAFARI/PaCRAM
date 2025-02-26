@@ -1,5 +1,7 @@
 ## PaCRAM: Understanding RowHammer Under Reduced Refresh Latency: Experimental Analysis of Real DRAM Chips and Implications on Future Solutions
-PaCRAM is a technique that reduces the performance overhead of RowHammer mitigation mechanisms by carefully reducing the preventive refresh latency that are issued by RowHammer mitigations without compromising system security.
+PaCRAM is a technique that reduces the performance and energy overheads of the existing RowHammer mitigation mechanisms by carefully reducing the latency of preventive refreshes issued by existing mitigation mechanisms without compromising system security. PaCRAM leverages the key takeaway from our experimental characterization using 388 DDR4 DRAM chips from three major manufacturers. Described in the HPCA 2025 paper: https://arxiv.org/abs/2502.11745
+
+This repo contains i) experimental characterization results and scripts to analyze them, and ii) PaCRAM implementation using Ramulator 2.0 and scripts to run and analyze evaluation results.
 
 ## Repository File Structure 
 
